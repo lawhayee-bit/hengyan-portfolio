@@ -2489,6 +2489,7 @@
             <div class="manuscript-links">
               <button class="editorial-btn" id="btn-open-paper">${p.btnModal}</button>
               <a class="editorial-link" href="https://doi.org/10.3390/risks14060129" target="_blank" rel="noopener noreferrer">${p.btnDoi} ↗</a>
+              <a class="editorial-link" href="https://github.com/lawhayee-bit/volatility-wavelet-spillover" target="_blank" rel="noopener noreferrer">GitHub Code ↗</a>
               <button class="editorial-link" id="btn-copy-bib">${p.btnBib}</button>
             </div>
           </div>
